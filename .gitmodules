@@ -1,3 +1,4 @@
 [submodule "src"]
 	path = src
-	url = https://github.com/airockchip/rknn-toolkit2.git
+	url = https://github.com/airockchip/rknn3-toolkit.git
+	branch = main

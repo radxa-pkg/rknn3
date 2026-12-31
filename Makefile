@@ -5,7 +5,7 @@
 -include .github/local/Makefile.local
 -include Makefile.extra
 
-PROJECT ?= rknn2
+PROJECT ?= rknn3
 CUSTOM_DEBUILD_ENV ?= DEB_BUILD_OPTIONS='parallel=1'
 CUSTOM_DEBUILD_ARG ?=
 

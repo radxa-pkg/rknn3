@@ -1,0 +1,12 @@
+# Rockchip ships a prebuilt server.
+rknpu3-rk3572: hardening-no-pie
+
+# Upstream does not provide this file.
+rknpu3-rk3572: no-manual-page
+
+# The runtime is also the development package.
+rknpu3-rk3572: link-to-shared-library-in-wrong-package
+
+# Rockchip ships unversioned runtime libraries.
+rknpu3-rk3572: package-name-doesnt-match-sonames
+rknpu3-rk3572: shared-library-lacks-version

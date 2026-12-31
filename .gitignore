@@ -1,4 +1,5 @@
 /.vscode*
 /SOURCE
 /VERSION
-/rknnlite2
+/obj-aarch64-linux-gnu/
+/rknn3lite

@@ -1,3 +1,9 @@
+rknn3 (1.2.0-1) UNRELEASED; urgency=medium
+
+  * Package RKNN3 for RK3572.
+
+ -- Xinming Chen <chenxinming@radxa.com>  Thu, 31 Dec 2026 06:44:34 +0000
+
 rknn2 (2.5.0-1) jammy; urgency=medium
 
   [ ZHANG Yuntian ]

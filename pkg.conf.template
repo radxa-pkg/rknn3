@@ -1,10 +1,8 @@
 {
   "*": {
     "Releases": [
-      "bookworm",
-      "bookworm-test",
-      "trixie",
-      "trixie-test"
+      "rk3572-trixie",
+      "rk3572-trixie-test"
     ]
   }
 }

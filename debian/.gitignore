@@ -1,8 +1,7 @@
 /.debhelper
 /debhelper-build-stamp
 /files
-/rknpu2-*/
-/python3-rknnlite2*/
+/rknpu3-*/
 /*.debhelper.log
 /*.postrm.debhelper
 /*.substvars

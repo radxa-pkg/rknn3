@@ -1,0 +1,6 @@
+#!/usr/bin/dh-exec
+
+src/rknn3-runtime/rknn3-api/Linux/aarch64/librknn3_api.so /usr/lib/aarch64-linux-gnu/
+obj-aarch64-linux-gnu/librknn3_api_native.so /usr/lib/aarch64-linux-gnu/
+src/rknn3-runtime/rknn3-api/include/*.h /usr/include/rknn3/
+src/rknn3-runtime/rknn3-server/Linux/aarch64/rknn3-server /usr/bin/

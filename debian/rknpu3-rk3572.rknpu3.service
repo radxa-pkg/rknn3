@@ -1,0 +1,11 @@
+[Unit]
+Description=RKNN3 server daemon
+Documentation=https://github.com/radxa-pkg/rknn3/
+ConditionPathExists=/dev/rknpu3
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/rknn3-server
+
+[Install]
+WantedBy=multi-user.target
